@@ -1,0 +1,1 @@
+Bitcoin L1 lacks specialized simulation layers; Opnet-Vibe-Core fills this gap using AI-driven discrete event logic.
